@@ -1,0 +1,16 @@
+{
+    "baseline_steps": 5,
+    "final_steps": 32,
+    "complexity_growth": 6.4,
+    "generated_environments": 3,
+    "rejected_candidates": 2,
+    "recorded_attempts": 5,
+    "acceptance_rate": 0.6,
+    "rejection_reasons": {
+        "Environment is unsolvable by BFS.": 1,
+        "The locked door can be bypassed.": 1
+    },
+    "all_environments_solvable": true,
+    "progressive_complexity_verified": true,
+    "three_rounds_completed": true
+}

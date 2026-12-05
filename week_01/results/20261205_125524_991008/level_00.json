@@ -1,0 +1,22 @@
+{
+    "name": "baseline",
+    "width": 5,
+    "height": 5,
+    "max_steps": 100,
+    "agent": {
+        "position": [
+            1,
+            1
+        ],
+        "direction": 0
+    },
+    "goal": [
+        3,
+        3
+    ],
+    "walls": [],
+    "keys": [],
+    "doors": [],
+    "mission": "Reach the destination in the warehouse.",
+    "hint": "Move towards the destination."
+}

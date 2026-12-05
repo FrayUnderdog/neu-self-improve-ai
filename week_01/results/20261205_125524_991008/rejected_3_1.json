@@ -1,0 +1,111 @@
+{
+    "config": {
+        "name": "warehouse_level_3_locked_maze",
+        "width": 9,
+        "height": 9,
+        "max_steps": 100,
+        "agent": {
+            "position": [
+                1,
+                1
+            ],
+            "direction": 0
+        },
+        "goal": [
+            7,
+            5
+        ],
+        "walls": [
+            [
+                3,
+                2
+            ],
+            [
+                3,
+                3
+            ],
+            [
+                3,
+                4
+            ],
+            [
+                4,
+                2
+            ],
+            [
+                4,
+                4
+            ],
+            [
+                5,
+                2
+            ],
+            [
+                5,
+                3
+            ],
+            [
+                5,
+                4
+            ],
+            [
+                7,
+                2
+            ],
+            [
+                7,
+                4
+            ],
+            [
+                2,
+                2
+            ],
+            [
+                2,
+                3
+            ],
+            [
+                6,
+                3
+            ],
+            [
+                6,
+                4
+            ],
+            [
+                3,
+                6
+            ],
+            [
+                4,
+                6
+            ],
+            [
+                5,
+                6
+            ]
+        ],
+        "keys": [
+            {
+                "position": [
+                    2,
+                    6
+                ],
+                "color": "yellow"
+            }
+        ],
+        "doors": [
+            {
+                "position": [
+                    6,
+                    5
+                ],
+                "color": "yellow",
+                "locked": true
+            }
+        ],
+        "mission": "Reach the destination in the warehouse.",
+        "hint": "Pick up the yellow key down the left corridor (near the bottom). Then head back up and go around the central block along the top edge to reach the locked yellow door on the right. Unlock it to enter the final chamber and reach the goal."
+    },
+    "error": "The locked door can be bypassed."
+}

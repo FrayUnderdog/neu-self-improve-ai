@@ -1,0 +1,55 @@
+{
+    "name": "warehouse_obstacle_course",
+    "width": 7,
+    "height": 7,
+    "max_steps": 100,
+    "agent": {
+        "position": [
+            1,
+            1
+        ],
+        "direction": 0
+    },
+    "goal": [
+        5,
+        5
+    ],
+    "walls": [
+        [
+            2,
+            2
+        ],
+        [
+            3,
+            2
+        ],
+        [
+            4,
+            2
+        ],
+        [
+            2,
+            3
+        ],
+        [
+            4,
+            3
+        ],
+        [
+            2,
+            4
+        ],
+        [
+            3,
+            4
+        ],
+        [
+            4,
+            4
+        ]
+    ],
+    "keys": [],
+    "doors": [],
+    "mission": "Reach the destination in the warehouse.",
+    "hint": "The central storage block is surrounded \u2014 go around it along the perimeter to reach the destination."
+}

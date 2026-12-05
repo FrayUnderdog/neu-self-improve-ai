@@ -1,0 +1,80 @@
+{
+    "name": "warehouse_level_2_locked_detour",
+    "width": 9,
+    "height": 7,
+    "max_steps": 100,
+    "agent": {
+        "position": [
+            1,
+            1
+        ],
+        "direction": 0
+    },
+    "goal": [
+        7,
+        3
+    ],
+    "walls": [
+        [
+            3,
+            2
+        ],
+        [
+            3,
+            3
+        ],
+        [
+            3,
+            4
+        ],
+        [
+            4,
+            2
+        ],
+        [
+            4,
+            4
+        ],
+        [
+            5,
+            2
+        ],
+        [
+            5,
+            3
+        ],
+        [
+            5,
+            4
+        ],
+        [
+            7,
+            2
+        ],
+        [
+            7,
+            4
+        ]
+    ],
+    "keys": [
+        {
+            "position": [
+                2,
+                5
+            ],
+            "color": "yellow"
+        }
+    ],
+    "doors": [
+        {
+            "position": [
+                6,
+                3
+            ],
+            "color": "yellow",
+            "locked": true
+        }
+    ],
+    "mission": "Reach the destination in the warehouse.",
+    "hint": "First pick up the yellow key in the upper-left. Then go around the central wall block along the top to reach and unlock the yellow door before entering the goal on the right."
+}

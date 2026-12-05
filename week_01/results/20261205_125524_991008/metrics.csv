@@ -1,0 +1,5 @@
+level,grid_size,obstacle_count,locked_doors,solution_steps,improvement,reward,solvable
+0,25,0,0,5,0,0.955,True
+1,49,7,0,14,9,0.874,True
+2,63,10,1,18,4,0.838,True
+3,81,17,1,32,14,0.712,True

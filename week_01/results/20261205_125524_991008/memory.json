@@ -1,0 +1,384 @@
+[
+    {
+        "level": 0,
+        "config": {
+            "name": "baseline",
+            "width": 5,
+            "height": 5,
+            "max_steps": 100,
+            "agent": {
+                "position": [
+                    1,
+                    1
+                ],
+                "direction": 0
+            },
+            "goal": [
+                3,
+                3
+            ],
+            "walls": [],
+            "keys": [],
+            "doors": [],
+            "mission": "Reach the destination in the warehouse.",
+            "hint": "Move towards the destination."
+        },
+        "metrics": {
+            "solvable": true,
+            "solution_steps": 5,
+            "grid_size": 25,
+            "obstacle_count": 0,
+            "locked_door_count": 0,
+            "reward": 0.955,
+            "solution": [
+                2,
+                2,
+                1,
+                2,
+                2
+            ]
+        }
+    },
+    {
+        "level": 1,
+        "config": {
+            "name": "warehouse_level_1_detour",
+            "width": 7,
+            "height": 7,
+            "max_steps": 100,
+            "agent": {
+                "position": [
+                    1,
+                    1
+                ],
+                "direction": 0
+            },
+            "goal": [
+                5,
+                4
+            ],
+            "walls": [
+                [
+                    2,
+                    1
+                ],
+                [
+                    2,
+                    2
+                ],
+                [
+                    3,
+                    2
+                ],
+                [
+                    4,
+                    3
+                ],
+                [
+                    1,
+                    4
+                ],
+                [
+                    2,
+                    4
+                ],
+                [
+                    4,
+                    4
+                ]
+            ],
+            "keys": [],
+            "doors": [],
+            "mission": "Reach the destination in the warehouse.",
+            "hint": "Head down the left corridor and follow the winding path around the block to the bottom row, then go up to the goal."
+        },
+        "metrics": {
+            "solvable": true,
+            "solution_steps": 14,
+            "grid_size": 49,
+            "obstacle_count": 7,
+            "locked_door_count": 0,
+            "reward": 0.874,
+            "solution": [
+                1,
+                2,
+                2,
+                0,
+                2,
+                2,
+                1,
+                2,
+                2,
+                0,
+                2,
+                2,
+                0,
+                2
+            ]
+        }
+    },
+    {
+        "level": 2,
+        "config": {
+            "name": "warehouse_level_2_locked_detour",
+            "width": 9,
+            "height": 7,
+            "max_steps": 100,
+            "agent": {
+                "position": [
+                    1,
+                    1
+                ],
+                "direction": 0
+            },
+            "goal": [
+                7,
+                3
+            ],
+            "walls": [
+                [
+                    3,
+                    2
+                ],
+                [
+                    3,
+                    3
+                ],
+                [
+                    3,
+                    4
+                ],
+                [
+                    4,
+                    2
+                ],
+                [
+                    4,
+                    4
+                ],
+                [
+                    5,
+                    2
+                ],
+                [
+                    5,
+                    3
+                ],
+                [
+                    5,
+                    4
+                ],
+                [
+                    7,
+                    2
+                ],
+                [
+                    7,
+                    4
+                ]
+            ],
+            "keys": [
+                {
+                    "position": [
+                        2,
+                        5
+                    ],
+                    "color": "yellow"
+                }
+            ],
+            "doors": [
+                {
+                    "position": [
+                        6,
+                        3
+                    ],
+                    "color": "yellow",
+                    "locked": true
+                }
+            ],
+            "mission": "Reach the destination in the warehouse.",
+            "hint": "First pick up the yellow key in the upper-left. Then go around the central wall block along the top to reach and unlock the yellow door before entering the goal on the right."
+        },
+        "metrics": {
+            "solvable": true,
+            "solution_steps": 18,
+            "grid_size": 63,
+            "obstacle_count": 10,
+            "locked_door_count": 1,
+            "reward": 0.838,
+            "solution": [
+                1,
+                2,
+                2,
+                2,
+                2,
+                0,
+                3,
+                2,
+                2,
+                2,
+                2,
+                2,
+                0,
+                2,
+                5,
+                2,
+                1,
+                2
+            ]
+        }
+    },
+    {
+        "level": 3,
+        "config": {
+            "name": "warehouse_level_3_locked_maze",
+            "width": 9,
+            "height": 9,
+            "max_steps": 100,
+            "agent": {
+                "position": [
+                    1,
+                    1
+                ],
+                "direction": 0
+            },
+            "goal": [
+                7,
+                6
+            ],
+            "walls": [
+                [
+                    3,
+                    2
+                ],
+                [
+                    3,
+                    3
+                ],
+                [
+                    3,
+                    4
+                ],
+                [
+                    3,
+                    5
+                ],
+                [
+                    3,
+                    6
+                ],
+                [
+                    3,
+                    7
+                ],
+                [
+                    5,
+                    1
+                ],
+                [
+                    5,
+                    2
+                ],
+                [
+                    5,
+                    3
+                ],
+                [
+                    5,
+                    5
+                ],
+                [
+                    5,
+                    6
+                ],
+                [
+                    5,
+                    7
+                ],
+                [
+                    2,
+                    3
+                ],
+                [
+                    2,
+                    4
+                ],
+                [
+                    2,
+                    5
+                ],
+                [
+                    6,
+                    5
+                ],
+                [
+                    6,
+                    6
+                ]
+            ],
+            "keys": [
+                {
+                    "position": [
+                        2,
+                        7
+                    ],
+                    "color": "yellow"
+                }
+            ],
+            "doors": [
+                {
+                    "position": [
+                        5,
+                        4
+                    ],
+                    "color": "yellow",
+                    "locked": true
+                }
+            ],
+            "mission": "Reach the destination in the warehouse.",
+            "hint": "Climb the left corridor to grab the yellow key at the top-left. A continuous divider blocks the way to the right; unlock the yellow door in the middle to pass into the right chamber and then go up to the goal."
+        },
+        "metrics": {
+            "solvable": true,
+            "solution_steps": 32,
+            "grid_size": 81,
+            "obstacle_count": 17,
+            "locked_door_count": 1,
+            "reward": 0.712,
+            "solution": [
+                1,
+                2,
+                2,
+                2,
+                2,
+                2,
+                2,
+                0,
+                3,
+                0,
+                2,
+                2,
+                2,
+                2,
+                2,
+                2,
+                1,
+                2,
+                2,
+                2,
+                1,
+                2,
+                2,
+                2,
+                0,
+                5,
+                2,
+                2,
+                2,
+                1,
+                2,
+                2
+            ]
+        }
+    }
+]

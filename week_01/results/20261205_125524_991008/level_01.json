@@ -1,0 +1,51 @@
+{
+    "name": "warehouse_level_1_detour",
+    "width": 7,
+    "height": 7,
+    "max_steps": 100,
+    "agent": {
+        "position": [
+            1,
+            1
+        ],
+        "direction": 0
+    },
+    "goal": [
+        5,
+        4
+    ],
+    "walls": [
+        [
+            2,
+            1
+        ],
+        [
+            2,
+            2
+        ],
+        [
+            3,
+            2
+        ],
+        [
+            4,
+            3
+        ],
+        [
+            1,
+            4
+        ],
+        [
+            2,
+            4
+        ],
+        [
+            4,
+            4
+        ]
+    ],
+    "keys": [],
+    "doors": [],
+    "mission": "Reach the destination in the warehouse.",
+    "hint": "Head down the left corridor and follow the winding path around the block to the bottom row, then go up to the goal."
+}
