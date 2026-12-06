@@ -1,0 +1,4 @@
+SQLAlchemy>=2.0,<2.1
+sqlacodegen>=3.0,<4.0
+matplotlib>=3.8
+numpy>=1.24

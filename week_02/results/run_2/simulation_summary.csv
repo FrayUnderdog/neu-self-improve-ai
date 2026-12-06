@@ -1,0 +1,3 @@
+policy,theoretical_value,episodes,completed,completion_rate,mean_steps,mean_return,max_steps_observed,absolute_value_error
+initial,-8.896364944614788,2000,2000,1.0,39.706,-8.863827565509604,230,0.03253737910518417
+optimal,-3.439,2000,2000,1.0,4,-3.439,4,0.0
