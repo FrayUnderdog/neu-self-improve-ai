@@ -20,3 +20,18 @@ __pycache__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Local backups
+*_backup.ipynb
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local environment configuration
+.env
