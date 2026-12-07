@@ -1,0 +1,59 @@
+{
+  "implementation_version": 1,
+  "algorithm": "PPO-Clip",
+  "optimizer": "Adam",
+  "environments": {
+    "CartPole-v1": {},
+    "Acrobot-v1": {},
+    "FrozenLake-v1": {
+      "map_name": "4x4",
+      "is_slippery": false
+    },
+    "CliffWalking-v1": {
+      "max_episode_steps": 300
+    },
+    "Blackjack-v1": {}
+  },
+  "experiments": {
+    "CartPole-v1": {
+      "episodes": 600,
+      "smooth_window": 30
+    },
+    "Acrobot-v1": {
+      "episodes": 300,
+      "smooth_window": 20
+    },
+    "FrozenLake-v1": {
+      "episodes": 1000,
+      "smooth_window": 50
+    },
+    "CliffWalking-v1": {
+      "episodes": 300,
+      "smooth_window": 20
+    },
+    "Blackjack-v1": {
+      "episodes": 3000,
+      "smooth_window": 100
+    }
+  },
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "ppo_config": {
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "gae_lambda": 0.95,
+    "clip_epsilon": 0.2,
+    "rollout_steps": 1024,
+    "update_epochs": 4,
+    "minibatch_size": 64,
+    "value_coef": 0.5,
+    "entropy_coef": 0.01,
+    "max_grad_norm": 0.5
+  },
+  "hidden_dim": 64,
+  "torch_version": "2.15.0+cpu",
+  "gymnasium_version": "1.4.0"
+}

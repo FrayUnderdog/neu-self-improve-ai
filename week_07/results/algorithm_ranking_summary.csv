@@ -1,0 +1,5 @@
+Algorithm,First_Place,Top_Two,Mean_Rank,Total_Runtime
+REINFORCE,1,2,2.6,303.4713
+REINFORCE with Baseline,0,1,3.0,401.973
+Actor-Critic,1,2,3.0,319.4866
+PPO,3,5,1.4,112.00628448900011
