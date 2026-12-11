@@ -1,0 +1,21 @@
+{
+  "method": "search_r1_grpo",
+  "checkpoint_type": "official",
+  "model": "PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-3b-it-em-grpo-v0.2",
+  "dataset": "Bamboogle",
+  "total": 125,
+  "correct": 7,
+  "exact_match": 0.056,
+  "answered": 55,
+  "answer_rate": 0.44,
+  "search_calls": 73,
+  "average_searches": 0.584,
+  "elapsed_seconds": 206.65097504199997,
+  "max_searches": 4,
+  "max_response_tokens": 500,
+  "max_observation_tokens": 500,
+  "max_model_len": 8192,
+  "temperature": 0.0,
+  "retrieval_top_k": 3,
+  "batch_size": 16
+}

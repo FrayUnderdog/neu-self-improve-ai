@@ -1,0 +1,48 @@
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+.modal.toml
+
+# Model weights and training artifacts
+checkpoints/
+huggingface/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+
+# Python environment and caches
+.venv/
+__pycache__/
+*.pyc
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Local debugging backups
+*_before_resume.py
+*_smoke.py
+search_agent_v[0-9]*.py
+
+# Large training artifacts
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.index
+*.parquet
+checkpoint-*/
+
+# Runtime logs
+*.log

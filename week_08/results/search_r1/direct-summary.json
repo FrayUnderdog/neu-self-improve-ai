@@ -1,0 +1,12 @@
+{
+  "method": "direct_inference",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "dataset": "Bamboogle",
+  "total": 125,
+  "correct": 2,
+  "exact_match": 0.016,
+  "elapsed_seconds": 33.148312217,
+  "max_new_tokens": 64,
+  "do_sample": false,
+  "batch_size": 8
+}

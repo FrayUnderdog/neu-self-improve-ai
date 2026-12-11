@@ -1,0 +1,27 @@
+{
+  "method": "base",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "adapter": null,
+  "dataset": "Bamboogle",
+  "total": 125,
+  "correct": 14,
+  "exact_match": 0.112,
+  "answered": 84,
+  "answer_rate": 0.672,
+  "search_calls": 156,
+  "average_searches": 1.248,
+  "average_model_tokens": 82.848,
+  "average_environment_tokens": 331.344,
+  "status_distribution": {
+    "answered": 84,
+    "invalid_or_incomplete": 41
+  },
+  "elapsed_seconds": 441.49404358199996,
+  "max_searches": 2,
+  "max_response_tokens": 256,
+  "max_observation_tokens": 256,
+  "retrieval_top_k": 3,
+  "batch_size": 8,
+  "do_sample": false,
+  "peak_gpu_memory_gib": 6.415419578552246
+}

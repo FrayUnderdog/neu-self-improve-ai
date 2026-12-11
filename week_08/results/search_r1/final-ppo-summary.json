@@ -1,0 +1,27 @@
+{
+  "method": "ppo",
+  "model": "Qwen/Qwen2.5-3B-Instruct",
+  "adapter": "/data/search_r1/trained/ppo-train-100",
+  "dataset": "Bamboogle",
+  "total": 125,
+  "correct": 21,
+  "exact_match": 0.168,
+  "answered": 65,
+  "answer_rate": 0.52,
+  "search_calls": 168,
+  "average_searches": 1.344,
+  "average_model_tokens": 403.032,
+  "average_environment_tokens": 360.864,
+  "status_distribution": {
+    "invalid_or_incomplete": 60,
+    "answered": 65
+  },
+  "elapsed_seconds": 1141.571115807,
+  "max_searches": 2,
+  "max_response_tokens": 256,
+  "max_observation_tokens": 256,
+  "retrieval_top_k": 3,
+  "batch_size": 8,
+  "do_sample": false,
+  "peak_gpu_memory_gib": 7.296243190765381
+}

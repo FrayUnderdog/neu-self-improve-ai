@@ -1,0 +1,10 @@
+{
+  "index_repo": "PeterJinGo/wiki-18-e5-index",
+  "index_revision": "a4d31160a035f30764604f4827cd8f1d0315eb86",
+  "corpus_repo": "PeterJinGo/wiki-18-corpus",
+  "corpus_revision": "69c1c00ffe7c5554c68d8548355cb22e46aabc51",
+  "embedding_model": "intfloat/e5-base-v2",
+  "top_k": 3,
+  "index_bytes": 64559075373,
+  "corpus_bytes": 14393573105
+}

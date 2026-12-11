@@ -1,0 +1,4 @@
+method,correct,total,em_percent,answer_rate_percent,average_searches,average_model_tokens,runtime_seconds
+base,14,125,11.200000000000001,67.2,1.248,82.85,441.49
+grpo,15,125,12.0,97.6,1.072,76.98,587.26
+ppo,21,125,16.8,52.0,1.344,403.03,1141.57

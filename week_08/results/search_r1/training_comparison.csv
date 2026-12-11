@@ -1,0 +1,3 @@
+algorithm,rollout_rounds,total_rollouts,optimizer_updates,mean_reward,runtime_seconds,peak_gpu_memory_gib
+grpo,100,800,100,0.2825,2639.31,9.37
+ppo,100,800,800,0.2925,3915.59,24.81
