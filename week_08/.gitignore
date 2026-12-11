@@ -46,3 +46,6 @@ checkpoint-*/
 
 # Runtime logs
 *.log
+
+# Windows download metadata
+*:Zone.Identifier
