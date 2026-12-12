@@ -76,6 +76,3 @@ Run from `week_09` with the course Modal workspace and dependencies configured. 
 - WeightCode repository: `uv sync --locked` and `uv run weightcode reproduce scan`.
 - `finalize_week09.py`: collect and verify saved results, build figures and the experiment report (no GPU).
 
-## Experimental scope and reproducibility
-
-The experiments use small samples, single training seeds, finite training budgets, a simplified search/tool stack, and strict answer matching. Training reward improvements do not imply test performance improvements. Part 3 uses a substitute frontier model and a quantized linear inner policy for the trainer; its results should not be labeled an exact Astra replication. The SCAN result uses the authors' released program. Checkpoints and full audit logs are retained in course Modal volumes and local results. No claim is made about instructor acceptance or extra-credit points.
