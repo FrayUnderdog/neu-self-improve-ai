@@ -1,5 +1,3 @@
-
-cat > README.md <<'EOF'
 # Week 2: Policy Improvement
 
 ## Warehouse Robot Policy Optimization
@@ -297,4 +295,3 @@ Chapter 4: Dynamic Programming.
 Chapter 5: Monte Carlo Methods.
 
 https://incompleteideas.net/book/the-book-2nd.html
-EOF

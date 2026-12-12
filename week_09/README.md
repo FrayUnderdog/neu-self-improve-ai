@@ -12,7 +12,7 @@ This project implements small-budget AgentFlow/Flow-GRPO experiments, a transfer
 | AgentFlow | 58.4 | 25.6 | 32/125 |
 | Flow-GRPO | 69.6 | 24.8 | 31/125 |
 
-The Part 1 values above are from the previously reported local experiment results and paper comparison, not re-read by this collection script. The adapted implementation uses Qwen2.5-7B-Instruct, four roles, Wikipedia retrieval, a shared backbone and planner-only LoRA. Training used 50 groups of four rollouts. There were 10 mixed-reward groups and 20 optimizer updates. This was a small-budget adaptation, not an exact reproduction of the paper's search stack, training scale, or scores. The trained adapter did not improve over our AgentFlow baseline.
+The table summarizes the recorded Bamboogle evaluation results and the published AgentFlow results. The adapted implementation uses Qwen2.5-7B-Instruct, four roles, Wikipedia retrieval, a shared backbone and planner-only LoRA. Training used 50 groups of four rollouts. There were 10 mixed-reward groups and 20 optimizer updates. This was a small-budget adaptation, not an exact reproduction of the paper's search stack, training scale, or scores. The trained adapter did not improve over our AgentFlow baseline. The exact model revision was not recorded for the original AgentFlow baseline evaluation; subsequent Flow-GRPO training used a pinned model revision.
 
 ## Part 2 — Generalization to logical reasoning
 
@@ -74,8 +74,8 @@ Run from `week_09` with the course Modal workspace and dependencies configured. 
 - `modal_sixth.py`: `train`, `evaluate` (requires saved sixth response).
 - `modal_wsp_trainer.py`: `check`, `train`.
 - WeightCode repository: `uv sync --locked` and `uv run weightcode reproduce scan`.
-- `finalize_week09.py`: collect and verify saved results, build figures and this draft (no GPU).
+- `finalize_week09.py`: collect and verify saved results, build figures and the experiment report (no GPU).
 
-## Limitations and provenance
+## Experimental scope and reproducibility
 
-The experiments use small samples, single training seeds, finite training budgets, a simplified search/tool stack, and strict answer matching. Training reward improvements do not imply test performance improvements. Part 3 uses a substitute frontier model and a quantized linear inner policy for the trainer; its results should not be labeled an exact Astra replication. The SCAN result uses the authors' released program. Checkpoints and full audit logs are retained in course Modal volumes and local results. No claim is made about instructor acceptance or extra-credit points. Review the actual source, assignment rubric, and course AI-assistance disclosure policy before submission.
+The experiments use small samples, single training seeds, finite training budgets, a simplified search/tool stack, and strict answer matching. Training reward improvements do not imply test performance improvements. Part 3 uses a substitute frontier model and a quantized linear inner policy for the trainer; its results should not be labeled an exact Astra replication. The SCAN result uses the authors' released program. Checkpoints and full audit logs are retained in course Modal volumes and local results. No claim is made about instructor acceptance or extra-credit points.
