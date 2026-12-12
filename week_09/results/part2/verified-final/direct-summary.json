@@ -1,0 +1,42 @@
+{
+  "method": "direct",
+  "split": "test",
+  "total": 150,
+  "correct": 29,
+  "accuracy": 0.19333333333333333,
+  "valid_label_rate": 1.0,
+  "prediction_counts": {
+    "Unknown": 135,
+    "Entailment": 11,
+    "Contradiction": 4
+  },
+  "by_difficulty": {
+    "easy": {
+      "total": 50,
+      "correct": 1,
+      "accuracy": 0.02
+    },
+    "hard": {
+      "total": 50,
+      "correct": 1,
+      "accuracy": 0.02
+    },
+    "medium": {
+      "total": 50,
+      "correct": 27,
+      "accuracy": 0.54
+    }
+  },
+  "average_turns": 0.0,
+  "average_checks": 0.0,
+  "invalid_plans": 0,
+  "elapsed_seconds": 15.392283455000001,
+  "peak_gpu_memory_gib": 14.292658805847168,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dataset_revision": "95f6920c2428c762ba6a6a2038af7dbe15eb7c75",
+  "eval_revision": "987d7c855c7c77c9c41cdbc004559e88f1a66122",
+  "metric": "strict_label_accuracy",
+  "max_turns": 3,
+  "adapter": null
+}

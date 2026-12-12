@@ -1,0 +1,18 @@
+{
+  "method": "agentflow-grpo",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "dataset_revision": "b7d80abfee334a7a91cb377544f09180d58b34f6",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "adapter": "/checkpoints/part1/flow-part1-50/checkpoint-0050",
+  "dataset": "Bamboogle",
+  "metric": "normalized_exact_match",
+  "total": 125,
+  "correct": 31,
+  "exact_match": 0.248,
+  "max_turns": 3,
+  "average_turns": 2.4,
+  "average_searches": 1.528,
+  "invalid_plans": 0,
+  "elapsed_seconds": 678.793327202,
+  "peak_gpu_memory_gib": 14.764461517333984
+}

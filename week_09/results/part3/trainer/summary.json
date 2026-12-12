@@ -1,0 +1,301 @@
+{
+  "algorithm": "token-level-ppo",
+  "config": {
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "seed": 42,
+    "steps": 1,
+    "train_tasks": 8,
+    "eval_tasks": 4,
+    "train_seeds": [
+      20000,
+      20001,
+      20002,
+      20003,
+      20004,
+      20005,
+      20006,
+      20007
+    ],
+    "eval_seeds": [
+      30000,
+      30001,
+      30002,
+      30003,
+      30004,
+      30005,
+      30006,
+      30007,
+      30008,
+      30009,
+      30010,
+      30011,
+      30012,
+      30013,
+      30014,
+      30015
+    ],
+    "rollouts_per_task": 2,
+    "tasks_per_step": 2,
+    "actor_lr": 2e-05,
+    "critic_lr": 0.0001,
+    "epochs": 2,
+    "gamma": 1.0,
+    "gae_lambda": 0.95,
+    "clip": 0.2,
+    "kl_coef": 0.001,
+    "lora_rank": 8,
+    "alphabet": "01234",
+    "weight_values": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "reward": "mean game return / max return"
+  },
+  "steps": 1,
+  "optimizer_updates": 2,
+  "parameters_updated": true,
+  "history": [
+    {
+      "step": 1,
+      "rollouts": 4,
+      "model_tokens": 88,
+      "mean_reward": 0.05275,
+      "rewards": [
+        0.0455,
+        0.0405,
+        0.0,
+        0.125
+      ],
+      "optimizer_updates": 2,
+      "max_lora_change": 4.001486377092078e-05,
+      "max_critic_change": 0.00020013368339277804,
+      "epoch_metrics": [
+        {
+          "loss": -0.03227528464049101,
+          "actor_loss": -0.03271304164081812,
+          "value_loss": 0.0008755117887631059,
+          "reference_kl": 0.0,
+          "clip_fraction": 0.0,
+          "grad_norm": 3.7292916774749756
+        },
+        {
+          "loss": 0.1419517807662487,
+          "actor_loss": -0.032835609279572964,
+          "value_loss": 0.3495712950825691,
+          "reference_kl": 0.001743158689350821,
+          "clip_fraction": 0.06944444449618459,
+          "grad_norm": 91.62361907958984
+        }
+      ],
+      "seconds": 8.319418265
+    }
+  ],
+  "eval_before": {
+    "mean_normalized_reward": 0.03759375,
+    "tasks": [
+      {
+        "task_id": "eval-cart-0",
+        "digits": "03212321",
+        "mean_return": 22.5,
+        "reward": 0.045,
+        "episode_returns": [
+          27.0,
+          18.0,
+          15.0,
+          47.0,
+          26.0,
+          31.0,
+          18.0,
+          16.0,
+          22.0,
+          21.0,
+          22.0,
+          19.0,
+          11.0,
+          27.0,
+          22.0,
+          18.0
+        ]
+      },
+      {
+        "task_id": "eval-lake-0",
+        "digits": "322322222322222222222222222222222222",
+        "mean_return": 0.0625,
+        "reward": 0.0625,
+        "episode_returns": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "task_id": "eval-cart-1",
+        "digits": "03212321",
+        "mean_return": 21.4375,
+        "reward": 0.042875,
+        "episode_returns": [
+          27.0,
+          16.0,
+          14.0,
+          46.0,
+          25.0,
+          29.0,
+          17.0,
+          15.0,
+          22.0,
+          20.0,
+          22.0,
+          18.0,
+          11.0,
+          25.0,
+          20.0,
+          16.0
+        ]
+      },
+      {
+        "task_id": "eval-lake-1",
+        "digits": "0202020202020202020202020202020202020202020202020202020202020202",
+        "mean_return": 0.0,
+        "reward": 0.0,
+        "episode_returns": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "eval_after": {
+    "mean_normalized_reward": 0.03759375,
+    "tasks": [
+      {
+        "task_id": "eval-cart-0",
+        "digits": "03212321",
+        "mean_return": 22.5,
+        "reward": 0.045,
+        "episode_returns": [
+          27.0,
+          18.0,
+          15.0,
+          47.0,
+          26.0,
+          31.0,
+          18.0,
+          16.0,
+          22.0,
+          21.0,
+          22.0,
+          19.0,
+          11.0,
+          27.0,
+          22.0,
+          18.0
+        ]
+      },
+      {
+        "task_id": "eval-lake-0",
+        "digits": "322322222322222222222222222222222222",
+        "mean_return": 0.0625,
+        "reward": 0.0625,
+        "episode_returns": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "task_id": "eval-cart-1",
+        "digits": "03212321",
+        "mean_return": 21.4375,
+        "reward": 0.042875,
+        "episode_returns": [
+          27.0,
+          16.0,
+          14.0,
+          46.0,
+          25.0,
+          29.0,
+          17.0,
+          15.0,
+          22.0,
+          20.0,
+          22.0,
+          18.0,
+          11.0,
+          25.0,
+          20.0,
+          16.0
+        ]
+      },
+      {
+        "task_id": "eval-lake-1",
+        "digits": "0202020202020202020202020202020202020202020202020202020202020202",
+        "mean_return": 0.0,
+        "reward": 0.0,
+        "episode_returns": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "elapsed_seconds": 23.213203812,
+  "peak_gpu_memory_gib": 14.457557201385498
+}

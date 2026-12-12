@@ -1,0 +1,29 @@
+{
+  "environment": "Blackjack-v1",
+  "env_kwargs": {},
+  "state_dim": 45,
+  "action_dim": 2,
+  "hidden_dim": 64,
+  "observation_space": "Tuple(Discrete(32), Discrete(11), Discrete(2))",
+  "encoding": "Concatenated in order: One-hot of length 32, index = value - 0.; One-hot of length 11, index = value - 0.; One-hot of length 2, index = value - 0.",
+  "shapes": {
+    "network.0.weight": [
+      64,
+      45
+    ],
+    "network.0.bias": [
+      64
+    ],
+    "network.2.weight": [
+      2,
+      64
+    ],
+    "network.2.bias": [
+      2
+    ]
+  },
+  "architecture": "Linear -> ReLU -> Linear",
+  "action_selection": "Categorical(logits) sampling",
+  "max_episode_steps": null,
+  "gymnasium_version": "1.4.0"
+}

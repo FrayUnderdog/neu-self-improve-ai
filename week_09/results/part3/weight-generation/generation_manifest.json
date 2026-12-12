@@ -1,0 +1,16 @@
+{
+  "collection": "single_manual_chat_five_tasks",
+  "combined_prompt_sha256": "5f03546c2b87452ec9d8bebdf8130e384a6a0084ef71377761d6551b972707a3",
+  "individual_prompt_sha256": {
+    "CartPole-v1": "936388b93cd096550a5aa08a1ec2351b83bc8210879552bc4eaa4fce556d966c",
+    "Acrobot-v1": "dba90aa731de344b3fa5e56dabfb3e11144c758d74d8dd761af305b2061e1d37",
+    "FrozenLake-v1": "f84dcf14d0c7e27d13937ea8908bc68198a607aec800ddf2d60a22989fe7ac1d",
+    "CliffWalking-v1": "d419b7c096e1b9adb2d73af23318bec95d0c50b0cd6339bf37c3124b40f21b92",
+    "Blackjack-v1": "6e889356f9895397bad3ea8a304cef84d374fd4eb7999c64cbecc951c70c6e7e"
+  },
+  "feedback": "none requested",
+  "model_label_verification": "self-reported UI label",
+  "response_recovery": "reconstructed from original terminal transcript",
+  "model_label": "GPT-6.2 High",
+  "combined_response_sha256": "9625b6e59282107e92c72254f0e28e267bc1b9f4fc5edf8527814c4a47d53896"
+}

@@ -1,0 +1,21 @@
+{
+  "rounds": 50,
+  "total_rollouts": 200,
+  "mean_reward": 0.275,
+  "first_10_mean_reward": 0.225,
+  "last_10_mean_reward": 0.2,
+  "first_25_mean_reward": 0.32,
+  "last_25_mean_reward": 0.23,
+  "mixed_reward_groups": 10,
+  "zero_variance_groups": 40,
+  "optimizer_updates": 20,
+  "parameters_updated": true,
+  "max_lora_change": 4.33946552220732e-05,
+  "training_seconds": 1160.741439893,
+  "question_transitions": {
+    "both_correct": 28,
+    "both_wrong": 90,
+    "improved": 3,
+    "regressed": 4
+  }
+}

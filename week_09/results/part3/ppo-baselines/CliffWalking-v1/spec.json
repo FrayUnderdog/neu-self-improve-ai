@@ -1,0 +1,31 @@
+{
+  "environment": "CliffWalking-v1",
+  "env_kwargs": {
+    "max_episode_steps": 300
+  },
+  "state_dim": 48,
+  "action_dim": 4,
+  "hidden_dim": 64,
+  "observation_space": "Discrete(48)",
+  "encoding": "One-hot of length 48, index = value - 0.",
+  "shapes": {
+    "network.0.weight": [
+      64,
+      48
+    ],
+    "network.0.bias": [
+      64
+    ],
+    "network.2.weight": [
+      4,
+      64
+    ],
+    "network.2.bias": [
+      4
+    ]
+  },
+  "architecture": "Linear -> ReLU -> Linear",
+  "action_selection": "Categorical(logits) sampling",
+  "max_episode_steps": 300,
+  "gymnasium_version": "1.4.0"
+}

@@ -1,0 +1,4 @@
+method,paper_accuracy_percent,our_em_percent,correct,total,average_turns,average_searches,elapsed_seconds,peak_gpu_memory_gib
+Direct Inference,12.0,8.0,10,125,0,0,26.365148376,14.28870153427124
+AgentFlow,58.4,25.6,32,125,2.336,1.376,615.255491424,14.71099853515625
+Flow-GRPO,69.6,24.8,31,125,2.4,1.528,678.793327202,14.764461517333984

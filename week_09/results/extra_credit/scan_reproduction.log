@@ -1,0 +1,14 @@
+Running the published program without the sandbox (its sha256 is checked first). Pass --sandbox-python to run it inside bubblewrap.
+[1/4] Network, session record and program from Hugging Face -> out/scan/downloads/hf
+[2/4] SCAN text files from github.com/brendenlake/SCAN at c4b756c; rebuilding the paper's test split
+[3/4] Rerunning the program s9be29c2c302e4daa/final/ on the network (no language model)
+[4/4] Reading both networks on the held-out test commands (2,568 new, 1,000 old)
+
+  SCAN: a rule becomes a capability (Figure 1b, left)
+  Exact match on held-out test commands      before    after
+    new commands with 'jump' (2,568)          0.0%    99.8%
+    old commands (1,000)                     99.6%    99.6%
+  Weights changed: 257 of 803,975
+  Rebuilt network identical to the published one: yes (sha256 6c9bc3bdaf34)
+  Paper: +99.81 pt on new commands, +0.00 pt on old ones, 257 weights changed -> reproduced exactly
+Record: out/scan/runs/20261212T024741.955063Z/result.json

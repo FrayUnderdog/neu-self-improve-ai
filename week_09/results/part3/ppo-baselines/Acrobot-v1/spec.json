@@ -1,0 +1,29 @@
+{
+  "environment": "Acrobot-v1",
+  "env_kwargs": {},
+  "state_dim": 6,
+  "action_dim": 3,
+  "hidden_dim": 64,
+  "observation_space": "Box([ -1.        -1.        -1.        -1.       -12.566371 -28.274334], [ 1.        1.        1.        1.       12.566371 28.274334], (6,), float32)",
+  "encoding": "Raw numeric values, flattened in row-major order, shape (6,). No normalization.",
+  "shapes": {
+    "network.0.weight": [
+      64,
+      6
+    ],
+    "network.0.bias": [
+      64
+    ],
+    "network.2.weight": [
+      3,
+      64
+    ],
+    "network.2.bias": [
+      3
+    ]
+  },
+  "architecture": "Linear -> ReLU -> Linear",
+  "action_selection": "Categorical(logits) sampling",
+  "max_episode_steps": 500,
+  "gymnasium_version": "1.4.0"
+}

@@ -1,0 +1,11 @@
+{
+  "new_before": 0.0,
+  "new_after": 99.8,
+  "old_before": 99.6,
+  "old_after": 99.6,
+  "weights_changed": 257,
+  "total_weights": 803975,
+  "identical_network": true,
+  "source_commit": "297c24db4b63c09a78d3552ac5f90865eaf95c9a",
+  "author_record_copied": true
+}

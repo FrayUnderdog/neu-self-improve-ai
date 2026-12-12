@@ -1,0 +1,16 @@
+{
+  "method": "direct_inference",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": null,
+  "dataset": "Bamboogle",
+  "metric": "normalized_exact_match",
+  "total": 125,
+  "correct": 10,
+  "exact_match": 0.08,
+  "elapsed_seconds": 26.365148376,
+  "max_new_tokens": 64,
+  "do_sample": false,
+  "batch_size": 4,
+  "seed": 42,
+  "peak_gpu_memory_gib": 14.28870153427124
+}

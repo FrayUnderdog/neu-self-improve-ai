@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="460" viewBox="0 0 920 460">
+<rect width="100%" height="100%" fill="white"/>
+<text x="32" y="40" font-family="Arial,sans-serif" font-size="24" text-anchor="start" fill="#27364a" font-weight="bold">WeightCode SCAN CPU reproduction (%)</text>
+<rect x="80" y="62" width="13" height="13" fill="#376d9e"/>
+<text x="100" y="74" font-family="Arial,sans-serif" font-size="13" text-anchor="start" fill="#27364a" font-weight="normal">Before</text>
+<rect x="330" y="62" width="13" height="13" fill="#139684"/>
+<text x="350" y="74" font-family="Arial,sans-serif" font-size="13" text-anchor="start" fill="#27364a" font-weight="normal">After</text>
+<line x1="78" y1="350.0" x2="895" y2="350.0" stroke="#dce3eb"/>
+<text x="68" y="355.0" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#27364a" font-weight="normal">0</text>
+<line x1="78" y1="300.0" x2="895" y2="300.0" stroke="#dce3eb"/>
+<text x="68" y="305.0" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#27364a" font-weight="normal">20</text>
+<line x1="78" y1="250.0" x2="895" y2="250.0" stroke="#dce3eb"/>
+<text x="68" y="255.0" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#27364a" font-weight="normal">40</text>
+<line x1="78" y1="200.0" x2="895" y2="200.0" stroke="#dce3eb"/>
+<text x="68" y="205.0" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#27364a" font-weight="normal">60</text>
+<line x1="78" y1="150.0" x2="895" y2="150.0" stroke="#dce3eb"/>
+<text x="68" y="155.0" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#27364a" font-weight="normal">80</text>
+<line x1="78" y1="100.0" x2="895" y2="100.0" stroke="#dce3eb"/>
+<text x="68" y="105.0" font-family="Arial,sans-serif" font-size="13" text-anchor="end" fill="#27364a" font-weight="normal">100</text>
+<text x="282.25" y="375" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#27364a" font-weight="normal">New commands</text>
+<rect x="212.25" y="350.0" width="67" height="0.0" fill="#376d9e"/>
+<text x="245.75" y="344.0" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#27364a" font-weight="normal">0.0</text>
+<rect x="282.25" y="100.5" width="67" height="249.5" fill="#139684"/>
+<text x="315.75" y="94.5" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#27364a" font-weight="normal">99.8</text>
+<text x="690.75" y="375" font-family="Arial,sans-serif" font-size="13" text-anchor="middle" fill="#27364a" font-weight="normal">Old commands</text>
+<rect x="620.75" y="101.0" width="67" height="249.0" fill="#376d9e"/>
+<text x="654.25" y="95.0" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#27364a" font-weight="normal">99.6</text>
+<rect x="690.75" y="101.0" width="67" height="249.0" fill="#139684"/>
+<text x="724.25" y="95.0" font-family="Arial,sans-serif" font-size="12" text-anchor="middle" fill="#27364a" font-weight="normal">99.6</text>
+<text x="32" y="428" font-family="Arial,sans-serif" font-size="13" text-anchor="start" fill="#27364a" font-weight="normal">257 of 803,975 weights modified; published checkpoint matched.</text>
+</svg>

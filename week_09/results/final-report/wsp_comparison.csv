@@ -1,0 +1,7 @@
+Environment,PPO mean,PPO std,Generated mean,Generated std,Winner
+CartPole-v1,191.0900,48.0774,500.0000,0.0000,LLM
+Acrobot-v1,-144.5700,40.2227,-90.2800,29.8434,LLM
+FrozenLake-v1,0.0200,0.1407,1.0000,0.0000,LLM
+CliffWalking-v1,-61.3200,51.2662,-13.0000,0.0000,LLM
+Blackjack-v1,-0.2500,0.9252,-0.0100,0.9374,LLM
+HalfCheetah-v5,665.5274,898.1897,-160.2317,187.8562,PPO

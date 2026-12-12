@@ -1,0 +1,70 @@
+{
+  "part2": {
+    "direct": 0.19333333333333333,
+    "base": 0.32666666666666666,
+    "part1": 0.30666666666666664,
+    "part2": 0.28
+  },
+  "majority": 0.44,
+  "wsp": [
+    {
+      "environment": "CartPole-v1",
+      "ppo_mean": 191.09,
+      "generated_mean": 500.0,
+      "winner": "LLM",
+      "model_label": "GPT-6.2 High"
+    },
+    {
+      "environment": "Acrobot-v1",
+      "ppo_mean": -144.57,
+      "generated_mean": -90.28,
+      "winner": "LLM",
+      "model_label": "GPT-6.2 High"
+    },
+    {
+      "environment": "FrozenLake-v1",
+      "ppo_mean": 0.02,
+      "generated_mean": 1.0,
+      "winner": "LLM",
+      "model_label": "GPT-6.2 High"
+    },
+    {
+      "environment": "CliffWalking-v1",
+      "ppo_mean": -61.32,
+      "generated_mean": -13.0,
+      "winner": "LLM",
+      "model_label": "GPT-6.2 High"
+    },
+    {
+      "environment": "Blackjack-v1",
+      "ppo_mean": -0.25,
+      "generated_mean": -0.01,
+      "winner": "LLM",
+      "model_label": "GPT-6.2 High"
+    },
+    {
+      "environment": "HalfCheetah-v5",
+      "ppo_mean": 665.5273862488924,
+      "generated_mean": -160.23170373345252,
+      "winner": "PPO",
+      "model_label": "GPT-6.2 High"
+    }
+  ],
+  "trainer": {
+    "steps": 1,
+    "updates": 2,
+    "eval_before": 0.03759375,
+    "eval_after": 0.03759375
+  },
+  "scan": {
+    "new_before": 0.0,
+    "new_after": 99.8,
+    "old_before": 99.6,
+    "old_after": 99.6,
+    "weights_changed": 257,
+    "total_weights": 803975,
+    "identical_network": true,
+    "source_commit": "297c24db4b63c09a78d3552ac5f90865eaf95c9a",
+    "author_record_copied": true
+  }
+}

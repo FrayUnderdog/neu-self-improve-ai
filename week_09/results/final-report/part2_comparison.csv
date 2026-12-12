@@ -1,0 +1,5 @@
+Method,Easy (%),Medium (%),Hard (%),Overall (%),Correct,Valid labels (%)
+Direct Qwen,2.00,54.00,2.00,19.33,29,100.00
+AgentFlow Base,46.00,28.00,24.00,32.67,49,96.00
+Part 1 Adapter,44.00,30.00,18.00,30.67,46,96.00
+Part 2 Adapter,34.00,32.00,18.00,28.00,42,92.67

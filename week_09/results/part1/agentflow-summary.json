@@ -1,0 +1,17 @@
+{
+  "method": "agentflow-base",
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": null,
+  "adapter": null,
+  "dataset": "Bamboogle",
+  "metric": "normalized_exact_match",
+  "total": 125,
+  "correct": 32,
+  "exact_match": 0.256,
+  "max_turns": 3,
+  "average_turns": 2.336,
+  "average_searches": 1.376,
+  "invalid_plans": 0,
+  "elapsed_seconds": 615.255491424,
+  "peak_gpu_memory_gib": 14.71099853515625
+}

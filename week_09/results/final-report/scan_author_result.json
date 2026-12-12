@@ -1,0 +1,58 @@
+{
+  "example": "scan",
+  "created_at": "2026-12-12T02:49:08.141550+00:00",
+  "instance_id": "ncc5c260f",
+  "session_id": "s9be29c2c302e4daa",
+  "test_sha256": "32f4aea890601a2193db6b704c3475fe3408812b391f79a455f1e9a15d6c393a",
+  "n_weights": 803975,
+  "replay": {
+    "session_id": "s9be29c2c302e4daa",
+    "program": "centroid_meanrow_floor.py",
+    "program_sha256": "b003c6b9e7a03a3d367633b600cb2ca8cac11cde428ea12b55bdc60362fc5320",
+    "runner": {
+      "isolation": "none",
+      "python": "/home/leo/projects/WeightCode/.venv/bin/python",
+      "memory_bytes": 8589934592,
+      "threads": 4,
+      "max_output_chars": 30000,
+      "driver_sha256": "c6f5bbc07cf895af3b50fef2af168e56f26dbace2217ad1258932af0b7d7b0cb",
+      "launcher_sha256": "2ee764df69ea9ae9386ef59d6076d4a9794e686f44a9254205b9d145a9929df9",
+      "file_size_limit_bytes": 268435456
+    },
+    "limits_source": "session.json",
+    "experience_content_sha256": "9806cdd3425e394089f2083f147c6a3957e97e54fac2923dee346838f3504255",
+    "deltas_sha256": "8057047b4015f31fd76ebc03411d0e5f8e0bac37ed747bdfe63354329fc3c005",
+    "tensors": [
+      "tok_emb.weight",
+      "head.weight",
+      "head.bias"
+    ],
+    "child_sha256": "6c9bc3bdaf347dfb6c868a71f17506bea58ab51f82707f236692604dc34198a0",
+    "child_sha256_of_record": "6c9bc3bdaf347dfb6c868a71f17506bea58ab51f82707f236692604dc34198a0",
+    "exact": true,
+    "n_changed": 257,
+    "n_changed_of_record": 257
+  },
+  "new": {
+    "n": 2568,
+    "em_base": 0.0,
+    "em_child": 0.9980529595015576,
+    "fixed": 2563,
+    "broken": 0
+  },
+  "old": {
+    "n": 1000,
+    "em_base": 0.996,
+    "em_child": 0.996,
+    "fixed": 0,
+    "broken": 0
+  },
+  "gain_points": 99.80529595015575,
+  "clean_points": 0.0,
+  "paper": {
+    "gain_points": 99.80529595015575,
+    "clean_points": 0.0,
+    "n_changed": 257
+  },
+  "matches_paper": true
+}

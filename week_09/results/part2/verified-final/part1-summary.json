@@ -1,0 +1,43 @@
+{
+  "method": "part1",
+  "split": "test",
+  "total": 150,
+  "correct": 46,
+  "accuracy": 0.30666666666666664,
+  "valid_label_rate": 0.96,
+  "prediction_counts": {
+    "Contradiction": 52,
+    "Entailment": 30,
+    "Unknown": 62,
+    "INVALID": 6
+  },
+  "by_difficulty": {
+    "easy": {
+      "total": 50,
+      "correct": 22,
+      "accuracy": 0.44
+    },
+    "hard": {
+      "total": 50,
+      "correct": 9,
+      "accuracy": 0.18
+    },
+    "medium": {
+      "total": 50,
+      "correct": 15,
+      "accuracy": 0.3
+    }
+  },
+  "average_turns": 2.546666666666667,
+  "average_checks": 0.06666666666666667,
+  "invalid_plans": 1,
+  "elapsed_seconds": 2450.883652149,
+  "peak_gpu_memory_gib": 14.499113082885742,
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "dataset_revision": "95f6920c2428c762ba6a6a2038af7dbe15eb7c75",
+  "eval_revision": "987d7c855c7c77c9c41cdbc004559e88f1a66122",
+  "metric": "strict_label_accuracy",
+  "max_turns": 3,
+  "adapter": "/checkpoints/part1/flow-part1-50/checkpoint-0050"
+}

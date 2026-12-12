@@ -1,0 +1,1350 @@
+{
+  "algorithm": "flow-grpo",
+  "config": {
+    "dataset": "Enigmata/knights_and_knaves",
+    "dataset_revision": "95f6920c2428c762ba6a6a2038af7dbe15eb7c75",
+    "eval_revision": "987d7c855c7c77c9c41cdbc004559e88f1a66122",
+    "model": "Qwen/Qwen2.5-7B-Instruct",
+    "model_revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+    "seed": 42,
+    "train_samples": 500,
+    "validation_samples": 100,
+    "test_samples": 150,
+    "exact_question_overlap": 0,
+    "normalized_scenario_overlap": 0,
+    "removed": {
+      "test_overlap": 950,
+      "duplicate_question": 3
+    },
+    "train_labels": {
+      "Entailment": 205,
+      "Contradiction": 196,
+      "Unknown": 99
+    },
+    "train_difficulty": {
+      "easy": 166,
+      "medium": 265,
+      "hard": 69
+    },
+    "task_version": "logic-v1",
+    "group_size": 4,
+    "lr": 2e-05,
+    "clip": 0.2,
+    "beta": 0.001,
+    "epochs": 2,
+    "max_turns": 3,
+    "lora_rank": 8
+  },
+  "steps": 50,
+  "total_rollouts": 200,
+  "mixed_reward_groups": 22,
+  "optimizer_updates": 44,
+  "parameters_updated": true,
+  "max_lora_change": 5.3006806410849094e-05,
+  "mean_reward": 0.2,
+  "elapsed_seconds": 3242.2855754009993,
+  "peak_gpu_memory_gib": 14.823266983032227,
+  "adapter_path": "/checkpoints/part2/logic-part2-50/checkpoint-0050",
+  "history": [
+    {
+      "step": 1,
+      "question_id": "train-707",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.75,
+      "seconds": 54.365071527
+    },
+    {
+      "step": 2,
+      "question_id": "train-2155",
+      "source": "train",
+      "rewards": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "reward": 0.5,
+      "advantages": [
+        1.0,
+        -1.0,
+        1.0,
+        -1.0
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.000848863273859024,
+      "grad_norm": 1.3078701496124268,
+      "clip_fraction": 0.00803400397611161,
+      "max_lora_change": 4.0027120121521875e-05,
+      "avg_turns": 2.5,
+      "seconds": 53.99804315100002
+    },
+    {
+      "step": 3,
+      "question_id": "train-199",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.0,
+      "seconds": 40.445686588
+    },
+    {
+      "step": 4,
+      "question_id": "train-289",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.0,
+      "seconds": 37.37373281000001
+    },
+    {
+      "step": 5,
+      "question_id": "train-950",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.25,
+      "seconds": 44.314971988000025
+    },
+    {
+      "step": 6,
+      "question_id": "train-1946",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 55.13024400199998
+    },
+    {
+      "step": 7,
+      "question_id": "train-1932",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 59.51022977299999
+    },
+    {
+      "step": 8,
+      "question_id": "train-496",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.75,
+      "seconds": 50.343403482999975
+    },
+    {
+      "step": 9,
+      "question_id": "train-1143",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.0,
+      "seconds": 35.18847949100001
+    },
+    {
+      "step": 10,
+      "question_id": "train-1952",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "reward": 0.25,
+      "advantages": [
+        -0.5773502588272095,
+        1.732050895690918,
+        -0.5773502588272095,
+        -0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 9.389221668243408e-05,
+      "grad_norm": 1.1214239597320557,
+      "clip_fraction": 0.011182598071172832,
+      "max_lora_change": 4.02068835683167e-05,
+      "avg_turns": 2.75,
+      "seconds": 59.38437458499993
+    },
+    {
+      "step": 11,
+      "question_id": "train-1075",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 72.488770533
+    },
+    {
+      "step": 12,
+      "question_id": "train-1879",
+      "source": "train",
+      "rewards": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "reward": 0.75,
+      "advantages": [
+        0.5773502588272095,
+        0.5773502588272095,
+        0.5773502588272095,
+        -1.732050895690918
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0012194011360406876,
+      "grad_norm": 1.4905786514282227,
+      "clip_fraction": 0.009162130610396464,
+      "max_lora_change": 4.0481798350811005e-05,
+      "avg_turns": 3.0,
+      "seconds": 81.60282442300002
+    },
+    {
+      "step": 13,
+      "question_id": "train-559",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "reward": 0.25,
+      "advantages": [
+        -0.5773502588272095,
+        -0.5773502588272095,
+        1.732050895690918,
+        -0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 8.360110223293304e-05,
+      "grad_norm": 0.6069069504737854,
+      "clip_fraction": 0.0035477053994933763,
+      "max_lora_change": 4.079614154761657e-05,
+      "avg_turns": 2.75,
+      "seconds": 79.656912608
+    },
+    {
+      "step": 14,
+      "question_id": "train-203",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.0,
+      "seconds": 48.07232896300002
+    },
+    {
+      "step": 15,
+      "question_id": "train-318",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reward": 0.5,
+      "advantages": [
+        -1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.001958172768354416,
+      "grad_norm": 0.9634388089179993,
+      "clip_fraction": 0.010742450909068186,
+      "max_lora_change": 4.1207735193893313e-05,
+      "avg_turns": 2.75,
+      "seconds": 78.453675965
+    },
+    {
+      "step": 16,
+      "question_id": "train-2463",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 77.54441450600001
+    },
+    {
+      "step": 17,
+      "question_id": "train-2715",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 82.55061110100002
+    },
+    {
+      "step": 18,
+      "question_id": "train-2913",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "reward": 0.25,
+      "advantages": [
+        -0.5773502588272095,
+        -0.5773502588272095,
+        -0.5773502588272095,
+        1.732050895690918
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0004776120185852051,
+      "grad_norm": 0.7759745717048645,
+      "clip_fraction": 0.001388888961325089,
+      "max_lora_change": 4.186492878943682e-05,
+      "avg_turns": 3.0,
+      "seconds": 84.41809955199994
+    },
+    {
+      "step": 19,
+      "question_id": "train-2909",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 77.03868592999993
+    },
+    {
+      "step": 20,
+      "question_id": "train-427",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.5,
+      "seconds": 64.14042652800003
+    },
+    {
+      "step": 21,
+      "question_id": "train-2722",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.75,
+      "seconds": 69.46681074399999
+    },
+    {
+      "step": 22,
+      "question_id": "train-644",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 73.52644103700004
+    },
+    {
+      "step": 23,
+      "question_id": "train-608",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 82.20020506499998
+    },
+    {
+      "step": 24,
+      "question_id": "train-933",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 1.75,
+      "seconds": 43.11416674899999
+    },
+    {
+      "step": 25,
+      "question_id": "train-2632",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.75,
+      "advantages": [
+        -1.732050895690918,
+        0.5773502588272095,
+        0.5773502588272095,
+        0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0008267611265182495,
+      "grad_norm": 1.09171462059021,
+      "clip_fraction": 0.005689660708109537,
+      "max_lora_change": 4.2133513488806784e-05,
+      "avg_turns": 3.0,
+      "seconds": 86.2055752220001
+    },
+    {
+      "step": 26,
+      "question_id": "train-752",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 77.63303269499988
+    },
+    {
+      "step": 27,
+      "question_id": "train-2063",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "reward": 0.25,
+      "advantages": [
+        -0.5773502588272095,
+        1.732050895690918,
+        -0.5773502588272095,
+        -0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 0.00016774982213974,
+      "grad_norm": 1.214358925819397,
+      "clip_fraction": 0.012789593466247121,
+      "max_lora_change": 4.241635906510055e-05,
+      "avg_turns": 3.0,
+      "seconds": 87.23632501199995
+    },
+    {
+      "step": 28,
+      "question_id": "train-1426",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.0,
+      "seconds": 42.97780087299998
+    },
+    {
+      "step": 29,
+      "question_id": "train-744",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "reward": 0.25,
+      "advantages": [
+        -0.5773502588272095,
+        -0.5773502588272095,
+        1.732050895690918,
+        -0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0003142859786748886,
+      "grad_norm": 1.181311845779419,
+      "clip_fraction": 0.0,
+      "max_lora_change": 4.2944448068737984e-05,
+      "avg_turns": 3.0,
+      "seconds": 85.55690785499996
+    },
+    {
+      "step": 30,
+      "question_id": "train-464",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "reward": 0.25,
+      "advantages": [
+        -0.5773502588272095,
+        1.732050895690918,
+        -0.5773502588272095,
+        -0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 0.0029767081141471863,
+      "grad_norm": 1.2402515411376953,
+      "clip_fraction": 0.011554951857154567,
+      "max_lora_change": 4.357637953944504e-05,
+      "avg_turns": 2.0,
+      "seconds": 53.350918757000045
+    },
+    {
+      "step": 31,
+      "question_id": "train-2907",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 74.91472856300015
+    },
+    {
+      "step": 32,
+      "question_id": "train-611",
+      "source": "train",
+      "rewards": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.25,
+      "advantages": [
+        1.732050895690918,
+        -0.5773502588272095,
+        -0.5773502588272095,
+        -0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 0.0011666566133499146,
+      "grad_norm": 0.9721381664276123,
+      "clip_fraction": 0.006871026086931427,
+      "max_lora_change": 4.4250598875805736e-05,
+      "avg_turns": 3.0,
+      "seconds": 80.78130022200003
+    },
+    {
+      "step": 33,
+      "question_id": "train-672",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 3.0,
+      "seconds": 72.99757376699995
+    },
+    {
+      "step": 34,
+      "question_id": "train-2150",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "reward": 0.25,
+      "advantages": [
+        -0.5773502588272095,
+        -0.5773502588272095,
+        1.732050895690918,
+        -0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0010355990380048752,
+      "grad_norm": 0.9425184726715088,
+      "clip_fraction": 0.0031136775699754553,
+      "max_lora_change": 4.530456499196589e-05,
+      "avg_turns": 2.75,
+      "seconds": 73.3016034929999
+    },
+    {
+      "step": 35,
+      "question_id": "train-107",
+      "source": "train",
+      "rewards": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "reward": 0.75,
+      "advantages": [
+        0.5773502588272095,
+        -1.732050895690918,
+        0.5773502588272095,
+        0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 0.00405159592628479,
+      "grad_norm": 2.4896440505981445,
+      "clip_fraction": 0.0034722222480922937,
+      "max_lora_change": 4.564164555631578e-05,
+      "avg_turns": 1.25,
+      "seconds": 27.99746245999995
+    },
+    {
+      "step": 36,
+      "question_id": "train-642",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.75,
+      "seconds": 70.51261053999997
+    },
+    {
+      "step": 37,
+      "question_id": "train-1197",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.25,
+      "seconds": 56.51062613799991
+    },
+    {
+      "step": 38,
+      "question_id": "train-2145",
+      "source": "train",
+      "rewards": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "reward": 0.75,
+      "advantages": [
+        0.5773502588272095,
+        -1.732050895690918,
+        0.5773502588272095,
+        0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 0.0011111684143543243,
+      "grad_norm": 0.7471194863319397,
+      "clip_fraction": 0.011517905979417264,
+      "max_lora_change": 4.5977154513821006e-05,
+      "avg_turns": 3.0,
+      "seconds": 86.40558890800003
+    },
+    {
+      "step": 39,
+      "question_id": "train-467",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "reward": 0.5,
+      "advantages": [
+        -1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0005558989942073822,
+      "grad_norm": 0.9878683090209961,
+      "clip_fraction": 0.007649331741655866,
+      "max_lora_change": 4.748320498038083e-05,
+      "avg_turns": 2.5,
+      "seconds": 70.38449157100013
+    },
+    {
+      "step": 40,
+      "question_id": "train-1604",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reward": 0.5,
+      "advantages": [
+        -1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0017984509468078613,
+      "grad_norm": 1.4298079013824463,
+      "clip_fraction": 0.007352941203862429,
+      "max_lora_change": 4.7196459490805864e-05,
+      "avg_turns": 1.75,
+      "seconds": 39.13039647000005
+    },
+    {
+      "step": 41,
+      "question_id": "train-2116",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.25,
+      "seconds": 59.51588468600039
+    },
+    {
+      "step": 42,
+      "question_id": "train-647",
+      "source": "train",
+      "rewards": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.25,
+      "advantages": [
+        1.732050895690918,
+        -0.5773502588272095,
+        -0.5773502588272095,
+        -0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 0.00023026391863822937,
+      "grad_norm": 1.018903374671936,
+      "clip_fraction": 0.0073230581668516,
+      "max_lora_change": 4.768845974467695e-05,
+      "avg_turns": 3.0,
+      "seconds": 85.49079973900007
+    },
+    {
+      "step": 43,
+      "question_id": "train-2450",
+      "source": "train",
+      "rewards": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "reward": 0.5,
+      "advantages": [
+        1.0,
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.001929212361574173,
+      "grad_norm": 1.0579817295074463,
+      "clip_fraction": 0.01218434361120065,
+      "max_lora_change": 4.797161091119051e-05,
+      "avg_turns": 3.0,
+      "seconds": 83.99950913099974
+    },
+    {
+      "step": 44,
+      "question_id": "train-678",
+      "source": "train",
+      "rewards": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "reward": 0.5,
+      "advantages": [
+        1.0,
+        -1.0,
+        -1.0,
+        1.0
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.004543643444776535,
+      "grad_norm": 1.1440097093582153,
+      "clip_fraction": 0.0078125,
+      "max_lora_change": 5.095481174066663e-05,
+      "avg_turns": 2.25,
+      "seconds": 60.59351891000006
+    },
+    {
+      "step": 45,
+      "question_id": "train-1404",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.0,
+      "seconds": 46.22182795799972
+    },
+    {
+      "step": 46,
+      "question_id": "train-2956",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        1,
+        1
+      ],
+      "reward": 0.75,
+      "advantages": [
+        -1.732050895690918,
+        0.5773502588272095,
+        0.5773502588272095,
+        0.5773502588272095
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0009709727019071579,
+      "grad_norm": 1.4323084354400635,
+      "clip_fraction": 0.0038949276010195413,
+      "max_lora_change": 5.032331682741642e-05,
+      "avg_turns": 3.0,
+      "seconds": 80.83473773500009
+    },
+    {
+      "step": 47,
+      "question_id": "train-253",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.5,
+      "seconds": 61.74326073800012
+    },
+    {
+      "step": 48,
+      "question_id": "train-2955",
+      "source": "train",
+      "rewards": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "reward": 0.0,
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "mixed_reward_group": false,
+      "optimizer_updates": 0,
+      "loss": null,
+      "grad_norm": null,
+      "clip_fraction": null,
+      "max_lora_change": 0.0,
+      "avg_turns": 2.5,
+      "seconds": 57.369715446999635
+    },
+    {
+      "step": 49,
+      "question_id": "train-1680",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "reward": 0.5,
+      "advantages": [
+        -1.0,
+        1.0,
+        -1.0,
+        1.0
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": -0.0001790076494216919,
+      "grad_norm": 0.9687514305114746,
+      "clip_fraction": 0.0026041667442768812,
+      "max_lora_change": 5.3006806410849094e-05,
+      "avg_turns": 2.5,
+      "seconds": 63.01055768100014
+    },
+    {
+      "step": 50,
+      "question_id": "train-254",
+      "source": "train",
+      "rewards": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "reward": 0.5,
+      "advantages": [
+        -1.0,
+        1.0,
+        1.0,
+        -1.0
+      ],
+      "mixed_reward_group": true,
+      "optimizer_updates": 2,
+      "loss": 0.0019636042416095734,
+      "grad_norm": 1.7975237369537354,
+      "clip_fraction": 0.01625994616188109,
+      "max_lora_change": 5.198912549531087e-05,
+      "avg_turns": 2.25,
+      "seconds": 53.28020972799959
+    }
+  ]
+}
